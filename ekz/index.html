@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дневник погоды</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>📊 Дневник погоды</h1>
+
+    <form id="weatherForm">
+        <div class="form-group">
+            <label for="date">Дата</label>
+            <input type="date" id="date" required>
+        </div>
+        <div class="form-group">
+            <label for="temperature">Температура (°C)</label>
+            <input type="number" id="temperature" placeholder="22" required>
+        </div>
+        <div class="form-group">
+            <label for="condition">Погода</label>
+            <input type="text" id="condition" placeholder="Солнечно" required>
+        </div>
+        <button type="submit">Добавить</button>
+    </form>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Дата</th>
+                <th>Температура</th>
+                <th>Погода</th>
+                <th>Действие</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+
+    <script src="storage.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
